@@ -31,3 +31,9 @@ Those are the known issues of the library, pull requests are welcome:
 2. Library can convert bursts into an animated `gif`, however when a `heic` animation is given (like the stars animation in the demo) library will only take the first shot of the animation.
 3. Support for IE11 is not here yet.
 4. The library requires a browser-like environment to work, i.e. it needs the existence of the DOM and window object.
+
+### Projects Using heic2any
+
+The following are live production projects using heic2any for client-side HEIC conversion:
+
+- **[I Have A Tool For That](https://ihaveatoolforthat.com/heic-to-jpg)** — Privacy-first HEIC to JPG/PNG converter. Uses heic2any to decode iPhone photos directly from a local file handle into an HTMLImageElement — no upload, no server-side codec. The converted image is then processed through the Canvas API and exported as JPG or PNG. ([Technical details](https://ihaveatoolforthat.com/privacy-guarantee))
